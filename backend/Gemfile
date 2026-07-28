@@ -1,0 +1,26 @@
+source "https://rubygems.org"
+git_source(:github) { |repo| "https://github.com/#{repo}.git" }
+
+ruby "3.2.2"
+
+gem "rails", "~> 7.1"
+gem "pg", "~> 1.5"
+gem "puma", "~> 6.4"
+gem "bootsnap", require: false
+
+# Graph database driver -- used by Neo4jSyncService to push extracted
+# tags/lines into Neo4j as a queryable knowledge graph.
+gem "neo4j-ruby-driver", "~> 4.4"
+
+# CORS so the Next.js frontend (different port/origin in dev) can call the API.
+gem "rack-cors"
+
+group :development, :test do
+  gem "rspec-rails", "~> 6.1"
+  gem "factory_bot_rails"
+  gem "dotenv-rails"
+end
+
+group :development do
+  gem "listen"
+end

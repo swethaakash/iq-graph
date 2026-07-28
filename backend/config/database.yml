@@ -1,0 +1,21 @@
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  host: <%= ENV.fetch("POSTGRES_HOST", "localhost") %>
+  username: <%= ENV.fetch("POSTGRES_USER", "iqgraph") %>
+  password: <%= ENV.fetch("POSTGRES_PASSWORD", "iqgraph") %>
+
+development:
+  <<: *default
+  database: iq_graph_development
+
+test:
+  <<: *default
+  database: iq_graph_test
+
+production:
+  <<: *default
+  database: iq_graph_production
+  username: <%= ENV["POSTGRES_USER"] %>
+  password: <%= ENV["POSTGRES_PASSWORD"] %>

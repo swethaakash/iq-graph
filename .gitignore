@@ -1,0 +1,17 @@
+# Backend
+backend/.env
+backend/storage/uploads/
+backend/log/
+backend/tmp/
+backend/.bundle/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+
+# OS
+.DS_Store
+
+# superseded by prototyping/ (kept only as local scratch history)
+/scratch/

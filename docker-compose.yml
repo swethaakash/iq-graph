@@ -1,0 +1,27 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: iqgraph
+      POSTGRES_PASSWORD: iqgraph
+      POSTGRES_DB: iq_graph_development
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+
+  neo4j:
+    image: neo4j:5-community
+    environment:
+      NEO4J_AUTH: neo4j/iqgraph_dev
+    ports:
+      - "7474:7474" # browser UI -- http://localhost:7474
+      - "7687:7687" # bolt (what the Rails driver connects to)
+    volumes:
+      - neo4j_data:/data
+
+volumes:
+  pg_data:
+  neo4j_data:
