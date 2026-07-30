@@ -96,4 +96,4 @@ Rails 7.1 (API-only) · PostgreSQL · Neo4j · Next.js 14 · Tesseract OCR · `n
 
 ---
 
-Built by Vejendla Swetha Akash — piping design engineer turned software engineer, M.S. Information Quality (University of Arkansas at Little Rock).
+Built by Vejendla Swetha Akash — software engineer, M.S. Information Quality (University of Arkansas at Little Rock).
